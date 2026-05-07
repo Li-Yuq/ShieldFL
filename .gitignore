@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data, logs, checkpoints, outputs
+data/
+logs/
+blockchain_logs/
+model/
+models/
+fig4_4_data/
+vendor/
+images/
+*.npy
+*.npz
+*.pth
+*.pt
+*.ckpt
+*.csv
+acc.txt
+log.txt
+best_acc.txt
+
+# Notebook checkpoints
+.ipynb_checkpoints/

@@ -1,0 +1,7 @@
+# Install torch/torchvision as a compatible pair for your CPU/CUDA platform.
+torch
+torchvision
+numpy
+Pillow
+matplotlib
+scikit-learn
